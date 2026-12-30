@@ -138,6 +138,25 @@
     content:"";position:absolute;inset:0 0 auto;height:5px;
     background:linear-gradient(90deg,var(--violet),var(--pink));
   }
+  /* Destaque dourado exclusivo do BetoviLauncher */
+  .program.launcher-highlight{
+    border:1.5px solid rgba(255,209,102,.78);
+    background:
+      radial-gradient(650px 220px at 50% -15%,rgba(255,209,102,.16),transparent 72%),
+      linear-gradient(165deg,#33264f,#251a4d 78%);
+    box-shadow:0 0 0 1px rgba(255,209,102,.12),
+      0 0 24px rgba(255,190,70,.19),
+      0 16px 42px rgba(0,0,0,.28);
+  }
+  .program.launcher-highlight::before{
+    height:5px;
+    background:linear-gradient(90deg,#9b6a22,#ffd166 35%,#fff0b3 50%,#ffd166 70%,#9b6a22);
+  }
+  .program.launcher-highlight .app-icon{
+    background:linear-gradient(145deg,#f7c85b,#a86d18);
+    color:#382307;
+    box-shadow:0 8px 24px rgba(255,190,70,.25);
+  }
   .program-top{display:flex;align-items:flex-start;gap:16px;flex-wrap:wrap}
   .app-icon{
     width:64px;height:64px;flex:none;border-radius:18px;display:grid;place-items:center;
@@ -170,6 +189,22 @@
   .btn-download[aria-disabled="true"]{background:rgba(255,255,255,.07);color:var(--faint);box-shadow:none;border:1px dashed rgba(196,181,253,.4);cursor:default}
   .download-note{color:var(--faint);font-weight:700;font-size:.92rem;max-width:380px}
   .download-note a{color:var(--violet2);font-weight:900}
+
+  /* Botão esmeralda exclusivo do BetoviLauncher */
+  .launcher-highlight .btn-download{
+    background:linear-gradient(135deg,#34d399 0%,#10b981 52%,#059669 100%);
+    color:#042f24;
+    border:1px solid rgba(167,243,208,.72);
+    box-shadow:0 10px 26px rgba(16,185,129,.30),
+      0 0 18px rgba(16,185,129,.20),
+      inset 0 1px 0 rgba(255,255,255,.28);
+  }
+  .launcher-highlight .btn-download:hover{
+    filter:brightness(1.08);
+    box-shadow:0 13px 32px rgba(16,185,129,.40),
+      0 0 24px rgba(16,185,129,.28),
+      inset 0 1px 0 rgba(255,255,255,.32);
+  }
 
   /* ---------- sobre ---------- */
   .about{
@@ -279,6 +314,29 @@
         <p>Só os do Betovi, sem loja dos outros no meio. Tudo grátis, direto ao ponto.</p>
       </div>
 
+      <article class="program featured launcher-highlight">
+        <div class="program-top">
+          <div class="app-icon" aria-hidden="true" style="font-size:30px">🎮</div>
+          <div>
+            <h3>BetoviLauncher</h3>
+            <p class="sub">Seus jogos e programas em um só lugar</p>
+          </div>
+          <div class="badges">
+            <span class="badge soon">Beta 0.9</span>
+            <span class="badge free">Grátis</span>
+            <span class="badge">Windows</span>
+          </div>
+        </div>
+        <p class="desc">Monte sua própria biblioteca: adicione fontes JSON, explore os catálogos disponíveis e baixe seus jogos pelo próprio launcher. Tudo em um só lugar, do seu jeito.</p>
+        <div class="program-actions">
+          <a class="btn btn-download" href="https://github.com/betovistore/betovistore.github.io/releases/download/v1.0.0/BetoviLauncher.BETA-Setup.exe" aria-label="Baixar BetoviLauncher Beta 0.9 para Windows">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 20h16"/></svg>
+            Baixar BetoviLauncher para Windows
+          </a>
+          <p class="download-note">Versão Beta 0.9 — as capas dos jogos e melhorias visuais estão previstas para a atualização de 05/01/2027. <a href="https://github.com/betovistore/betovistore.github.io/releases/tag/v1.0.0" target="_blank" rel="noopener">Ver detalhes da versão</a>.</p>
+        </div>
+      </article>
+
       <article class="program featured">
         <div class="program-top">
           <div class="app-icon" aria-hidden="true">
@@ -339,7 +397,7 @@
         </div>
         <p class="desc">Controlar o computador pelo celular, do sofá mesmo — touchpad, scroll fácil com uma mão, Esc grandão e teclado reduzido estilo celular.</p><div style="display:flex;border-radius:999px;overflow:hidden;margin-top:14px"><a href="https://github.com/betovistore/BetoviRemote/releases/download/v1.0.10/BetoviRemote.apk" style="flex:1;text-align:center;padding:15px 6px;background:#2ee6a8;color:#06281c;font-weight:800;text-decoration:none">📱 App Android<br><small>baixar APK</small></a><a href="https://github.com/betovistore/BetoviRemote/releases/download/v1.0.10/BetoviRemote-Setup.exe" style="flex:1;text-align:center;padding:15px 6px;background:#3b82f6;color:#fff;font-weight:800;text-decoration:none">💻 Programa PC<br><small>baixar EXE</small></a></div><p class="download-note">Baixa os dois: o programa no PC e o app no celular, no mesmo Wi-Fi.</p>
       </article>
-    <article class="program program-card"><div class="program-top"><div class="app-icon" aria-hidden="true" style="font-size:30px;display:grid;place-items:center">🧹</div><div><h3>BetoviClean</h3><p class="sub">PC limpinho, sem complicar</p></div><div class="badges"><span class="badge free">Grátis</span><span class="badge">Windows</span></div></div><p class="desc">Limpar, dar boost e otimizar o PC com prévia clara, feito pra pessoas leigas, fácil de usar: é só clicar, sem medo de apagar senha ou favorito.</p><p><a href="https://github.com/betovistore/BetoviClean/releases/download/v1.1.2/BetoviClean-Setup.exe" style="display:block;text-align:center;padding:14px;border-radius:999px;background:#2ee6a8;color:#06281c;font-weight:800;text-decoration:none">⬇ Baixar grátis para Windows</a></p></article><article class="program program-card"><div class="program-top"><div class="app-icon" aria-hidden="true" style="font-size:30px;display:grid;place-items:center">🎮</div><div><h3>Lançador das minhas coisas</h3><p class="sub">Meus jogos e programas num lugar só</p></div><div class="badges"><span class="badge soon">Em breve</span><span class="badge free">Grátis</span></div></div><p class="desc">Uma prateleira bonitinha com os jogos e programas do Socram, pra abrir tudo com um clique. Vem aí.</p><p><span style="display:block;text-align:center;padding:14px;border-radius:999px;background:#2ee6a8;color:#06281c;font-weight:800;opacity:.55;cursor:not-allowed">🔒 Baixar grátis para Windows — em breve</span></p></article><article class="program program-card"><div class="program-top"><div class="app-icon" aria-hidden="true" style="font-size:30px;display:grid;place-items:center">📋</div><div><h3>BetoviClip</h3><p class="sub">Copiar, colar e mandar arquivo</p></div><div class="badges"><span class="badge soon">Em breve</span><span class="badge free">Grátis</span></div></div><p class="desc">Texto, foto e arquivo do PC pro celular e vice-versa, no mesmo Wi-Fi, sem cabo e sem nuvem.</p><p><span style="display:block;text-align:center;padding:14px;border-radius:999px;background:#2ee6a8;color:#06281c;font-weight:800;opacity:.55;cursor:not-allowed">🔒 Baixar grátis para Windows — em breve</span></p></article><article class="program program-card"><div class="program-top"><div class="app-icon" aria-hidden="true" style="font-size:30px;display:grid;place-items:center">🔄</div><div><h3>BetoviConvert</h3><p class="sub">Converter arrastando</p></div><div class="badges"><span class="badge soon">Em breve</span><span class="badge free">Grátis</span></div></div><p class="desc">Foto, vídeo e áudio convertidos só arrastando o arquivo.</p><p><span style="display:block;text-align:center;padding:14px;border-radius:999px;background:#2ee6a8;color:#06281c;font-weight:800;opacity:.55;cursor:not-allowed">🔒 Baixar grátis para Windows — em breve</span></p></article></section>
+    <article class="program program-card"><div class="program-top"><div class="app-icon" aria-hidden="true" style="font-size:30px;display:grid;place-items:center">🧹</div><div><h3>BetoviClean</h3><p class="sub">PC limpinho, sem complicar</p></div><div class="badges"><span class="badge free">Grátis</span><span class="badge">Windows</span></div></div><p class="desc">Limpar, dar boost e otimizar o PC com prévia clara, feito pra pessoas leigas, fácil de usar: é só clicar, sem medo de apagar senha ou favorito.</p><p><a href="https://github.com/betovistore/BetoviClean/releases/download/v1.1.2/BetoviClean-Setup.exe" style="display:block;text-align:center;padding:14px;border-radius:999px;background:#2ee6a8;color:#06281c;font-weight:800;text-decoration:none">⬇ Baixar grátis para Windows</a></p></article><article class="program program-card"><div class="program-top"><div class="app-icon" aria-hidden="true" style="font-size:30px;display:grid;place-items:center">📋</div><div><h3>BetoviClip</h3><p class="sub">Copiar, colar e mandar arquivo</p></div><div class="badges"><span class="badge soon">Em breve</span><span class="badge free">Grátis</span></div></div><p class="desc">Texto, foto e arquivo do PC pro celular e vice-versa, no mesmo Wi-Fi, sem cabo e sem nuvem.</p><p><span style="display:block;text-align:center;padding:14px;border-radius:999px;background:#2ee6a8;color:#06281c;font-weight:800;opacity:.55;cursor:not-allowed">🔒 Baixar grátis para Windows — em breve</span></p></article><article class="program program-card"><div class="program-top"><div class="app-icon" aria-hidden="true" style="font-size:30px;display:grid;place-items:center">🔄</div><div><h3>BetoviConvert</h3><p class="sub">Converter arrastando</p></div><div class="badges"><span class="badge soon">Em breve</span><span class="badge free">Grátis</span></div></div><p class="desc">Foto, vídeo e áudio convertidos só arrastando o arquivo.</p><p><span style="display:block;text-align:center;padding:14px;border-radius:999px;background:#2ee6a8;color:#06281c;font-weight:800;opacity:.55;cursor:not-allowed">🔒 Baixar grátis para Windows — em breve</span></p></article></section>
 
     <!-- ============ SOBRE ============ -->
     <section id="sobre" aria-labelledby="sobre-title">
